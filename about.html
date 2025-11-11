@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Zihad</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.7;
+      background-color: #f9f9f9;
+    }
+
+    .navbar-brand img {
+      transition: transform 0.3s;
+    }
+
+    .navbar-brand img:hover {
+      transform: scale(1.1);
+    }
+
+    .profile-ring {
+      position: relative;
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      margin: 0 auto;
+      overflow: hidden;
+      padding: 6px;
+      background: conic-gradient(#ff66b2, #6a5acd, #00c2ff, #ff66b2);
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    }
+
+
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 5px solid #fff;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.4s;
+    }
+
+    .profile-img:hover {
+      transform: scale(1.05);
+    }
+
+    h2 {
+      color: #333;
+      font-weight: 700;
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .skills-list li {
+      margin-bottom: 8px;
+      position: relative;
+      padding-left: 20px;
+    }
+
+    .skills-list li::before {
+      content: '•';
+      color: #ff66b2;
+      position: absolute;
+      left: 0;
+      font-size: 20px;
+      line-height: 1;
+    }
+
+    .btn-gradient {
+      background: linear-gradient(135deg, #ff66b2, #6a5acd, #00c2ff);
+      color: #fff;
+      border: none;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn-gradient:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      background-color: #fff;
+      border-top: 1px solid #eaeaea;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
+      <img src="assets/img/233220360.jpg" alt="Profile" class="brand-img me-2 rounded-circle" width="40" height="40">
+      Zihad
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section class="container py-5">
+  <h2 class="fw-bold text-center mb-5">About Me</h2>
+  <div class="row align-items-center">
+    <div class="col-md-5 text-center mb-4 mb-md-0">
+      <div class="profile-ring">
+        <img src="assets/img/233220360.jpg" alt="Zihad" class="profile-img">
+      </div>
+    </div>
+    <div class="col-md-7">
+      <p>Hello! I'm <strong>Zihad</strong>, a passionate web developer and tech enthusiast from Bangladesh. I focus on building modern, responsive websites that offer smooth user experiences.</p>
+
+      <p>My expertise lies in <strong>Django</strong> and <strong>Python</strong> for backend development, while I use <strong>HTML, CSS, JavaScript, and Bootstrap</strong> to create beautiful, interactive front-end designs.</p>
+
+      <p>I've worked on projects like <strong>hospital management systems, e-commerce platforms, portfolio websites, and blood donation platforms</strong>. Problem-solving through code is what I love most.</p>
+
+      <p>Outside of coding, I enjoy exploring UI/UX trends and helping others learn and grow in tech.</p>
+
+      <div class="mt-4">
+        <h5 class="fw-bold">Skills</h5>
+        <ul class="list-unstyled skills-list">
+          <li>Django & Python (Backend Development)</li>
+          <li>HTML, CSS, JavaScript, Bootstrap (Frontend Design)</li>
+          <li>Databases: SQLite, MySQL</li>
+          <li>Version Control: Git & GitHub</li>
+          <li>Responsive Web Design & UI/UX Principles</li>
+        </ul>
+      </div>
+
+      <div class="mt-4">
+        <a href="portfolio.html" class="btn btn-gradient px-4 py-2">View My Work</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="text-center py-3 mt-5">
+  <p class="mb-0">&copy; 2025 Zihad. All rights reserved.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

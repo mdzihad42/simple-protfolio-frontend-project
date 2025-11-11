@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Zihad</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      scroll-behavior: smooth;
+    }
+
+    /* Navbar */
+    .navbar-brand img {
+      border-radius: 50%;
+      transition: transform 0.3s;
+    }
+
+    .navbar-brand img:hover {
+      transform: scale(1.1);
+    }
+
+    .navbar-dark .navbar-nav .nav-link.active {
+      color: #00c2ff;
+      font-weight: 600;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('assets//img/template-dark-navy-blue-luxury-premium-abstract-background-with-luxury-triangles-pattern-and-gold-lighting-lines-illustration-vector.jpg') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      color: #fff;
+      position: relative;
+    }
+
+    .hero-section h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero-section h1 .text-primary {
+      background: linear-gradient(90deg, #ff66b2, #6a5acd, #00c2ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-section p.lead {
+      font-size: 1.25rem;
+      margin-bottom: 30px;
+      color: #f0f0f0;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #ff66b2, #6a5acd, #00c2ff);
+      border: none;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+    }
+
+    .btn-outline-light {
+      border-color: #fff;
+      color: #fff;
+      transition: all 0.3s;
+    }
+
+    .btn-outline-light:hover {
+      background-color: #fff;
+      color: #333;
+    }
+
+    /* About Short Section */
+    .about-short h2 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .about-short p {
+      color: #555;
+      font-size: 1.1rem;
+      margin-bottom: 25px;
+    }
+
+    .btn-dark {
+      background-color: #333;
+      border: none;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn-dark:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+    }
+
+    /* Footer */
+    footer {
+      background-color: #111;
+      color: #ccc;
+      padding: 20px 0;
+      font-size: 0.95rem;
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeInUp 1s forwards;
+    }
+
+    .fade-in-delay {
+      animation-delay: 0.3s;
+    }
+
+    @keyframes fadeInUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero-section h1 {
+        font-size: 2.2rem;
+      }
+
+      .hero-section p.lead {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center fw-bold text-white" href="index.html">
+      <img src="assets/img/233220360.jpg" alt="Profile" width="40" height="40" class="me-2">
+      Zihad
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<header class="hero-section">
+  <div class="hero-content fade-in">
+    <h1 class="fw-bold mb-3">Hi, I'm <span class="text-primary">Zihad</span></h1>
+    <p class="lead mb-4">A passionate Web Application Developer crafting modern & user-friendly experiences.</p>
+    <a href="portfolio.html" class="btn btn-primary btn-lg me-2">View My Work</a>
+    <a href="contact.html" class="btn btn-outline-light btn-lg">Hire Me</a>
+  </div>
+</header>
+
+<section class="py-5 bg-light text-center about-short fade-in fade-in-delay">
+  <div class="container">
+    <h2>Who Am I?</h2>
+    <p>I’m a web developer specializing in creating dynamic and responsive websites using modern technologies like Django, PHP, and JavaScript frameworks. I love transforming ideas into digital experiences.</p>
+    <a href="about.html" class="btn btn-dark">More About Me</a>
+  </div>
+</section>
+
+<footer class="text-center mt-5">
+  <p class="mb-0">© 2025 Zihad. Crafted with ❤️ by me.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
